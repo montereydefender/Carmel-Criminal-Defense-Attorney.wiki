@@ -1,1 +1,1 @@
-Find the best [Carmel Criminal Defense Attorney](https://www.montereydefender.com/) at Monterey Criminal Defense Attorney. We have a group of confided in lawyers who can provide you with quality counsel to assist you with your criminal case. Get in touch with us today!
+Find the best **[Carmel Criminal Defense Attorney](https://www.montereydefender.com/)** at Monterey Criminal Defense Attorney. We have a group of confided in lawyers who can provide you with quality counsel to assist you with your criminal case. Get in touch with us today!
